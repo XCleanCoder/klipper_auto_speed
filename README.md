@@ -302,6 +302,7 @@ Recommended values:
 Recommended acceleration: 39183
 ```
 
+
 ### Velocity results
 ```
 AUTO SPEED found maximum velocity after #.##s
@@ -341,3 +342,4 @@ AUTO SPEED found recommended acceleration and velocity after 525.61s
 Recommended accel: 39183
 Recommended velocity: 442
 ```
+
